@@ -1,8 +1,26 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.notenest.app",
-    "sha256_cert_fingerprints": ["FE:DB:F6:9A:76:B1:7B:FA:E1:21:9A:79:28:91:D7:4B:D8:0A:84:D1:E8:1F:F2:D0:1D:49:17:FA:00:DD:8B:3F"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.notenest.app",
+      "sha256_cert_fingerprints": [
+        "FE:DB:F6:9A:76:B1:7B:FA:E1:21:9A:79:28:91:D7:4B:D8:0A:84:D1:E8:1F:F2:D0:1D:49:17:FA:00:DD:8B:3F"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abusaeedbd.library",
+      "sha256_cert_fingerprints": [
+        "39:A0:9C:F8:22:A7:43:1B:B9:3E:28:36:4E:09:80:FE:FF:54:B9:1F:9B:32:99:80:E1:EF:AE:F6:E4:BE:4D:28"
+      ]
+    }
   }
-}]
+]
